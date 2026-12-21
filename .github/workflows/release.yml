@@ -10,4 +10,4 @@ permissions:
 
 jobs:
   release:
-    uses: OneDragon-Anyone/plugin-template/.github/workflows/reusable-release.yml@v1
+    uses: OneDragon-Anyone/plugin-tools/.github/workflows/reusable-release.yml@v1

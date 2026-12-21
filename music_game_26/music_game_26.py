@@ -6,7 +6,7 @@ from one_dragon.base.operation.operation_edge import node_from
 from one_dragon.base.operation.operation_node import operation_node
 from one_dragon.base.operation.operation_round_result import OperationRoundResult
 from one_dragon.utils.log_utils import log
-from . import music_game_26_const
+from . import const
 from .engine import MusicGame26Engine
 from .music_game_26_config import MusicGame26Config
 from .screen_info_registry import register_music_game_26_screen_info
@@ -19,11 +19,11 @@ class MusicGame26App(ZApplication):
         ZApplication.__init__(
             self,
             ctx=ctx,
-            app_id=music_game_26_const.APP_ID,
-            op_name=music_game_26_const.APP_NAME,
+            app_id=const.APP_ID,
+            op_name=const.APP_NAME,
         )
         self.config: MusicGame26Config = self.ctx.run_context.get_config(
-            app_id=music_game_26_const.APP_ID,
+            app_id=const.APP_ID,
             instance_idx=self.ctx.current_instance_idx,
             group_id=application_const.DEFAULT_GROUP_ID,
         )

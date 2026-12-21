@@ -14,7 +14,7 @@ from one_dragon_qt.widgets.setting_card.help_card import HelpCard
 from one_dragon_qt.widgets.setting_card.spin_box_setting_card import SpinBoxSettingCard
 from one_dragon_qt.widgets.setting_card.switch_setting_card import SwitchSettingCard
 
-from . import music_game_26_const
+from . import const
 from .music_game_26_config import ROI_MODE_OPTIONS, MusicGame26Config
 
 
@@ -27,9 +27,9 @@ class MusicGame26Interface(AppRunInterface):
         AppRunInterface.__init__(
             self,
             ctx=ctx,
-            app_id=music_game_26_const.APP_ID,
+            app_id=const.APP_ID,
             object_name="music_game_26_interface",
-            nav_text_cn=music_game_26_const.APP_NAME,
+            nav_text_cn=const.APP_NAME,
             parent=parent,
         )
 
@@ -83,7 +83,7 @@ class MusicGame26Interface(AppRunInterface):
     def on_interface_shown(self) -> None:
         AppRunInterface.on_interface_shown(self)
         self.config = self.ctx.run_context.get_config(
-            app_id=music_game_26_const.APP_ID,
+            app_id=const.APP_ID,
             instance_idx=self.ctx.current_instance_idx,
             group_id=application_const.DEFAULT_GROUP_ID,
         )

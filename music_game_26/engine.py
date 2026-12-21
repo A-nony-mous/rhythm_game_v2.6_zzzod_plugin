@@ -11,7 +11,7 @@ from one_dragon.utils.log_utils import log
 from .keyboard_controller import (
     MusicGame26KeyboardController,
 )
-from . import music_game_26_const
+from . import const
 from .lane_worker import (
     HsvRange,
     LaneFramePacket,
@@ -188,7 +188,7 @@ class MusicGame26Engine:
         rois: list[Rect] = []
         for area_name in area_names:
             area = self.ctx.screen_loader.get_area(
-                music_game_26_const.APP_NAME, area_name
+                const.APP_NAME, area_name
             )
             if area is not None:
                 rois.append(area.rect)

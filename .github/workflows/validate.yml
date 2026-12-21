@@ -11,4 +11,4 @@ permissions:
 
 jobs:
   validate:
-    uses: OneDragon-Anyone/plugin-template/.github/workflows/reusable-validate.yml@v1
+    uses: OneDragon-Anyone/plugin-tools/.github/workflows/reusable-validate.yml@v1

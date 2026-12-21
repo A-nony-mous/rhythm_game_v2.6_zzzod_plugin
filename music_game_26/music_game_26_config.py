@@ -4,7 +4,7 @@ import copy
 
 from one_dragon.base.config.config_item import ConfigItem
 from one_dragon.base.operation.application.application_config import ApplicationConfig
-from . import music_game_26_const
+from . import const
 
 DEFAULT_CONFIG: dict = {
     "roi_mode": "triple",
@@ -28,9 +28,9 @@ DEFAULT_CONFIG: dict = {
         "green": ["f", "j"],
     },
     "head_hsv": {
-        "blue": {"lower": [96, 155, 220], "upper": [108, 255, 255]},
-        "pink": {"lower": [159, 90, 220], "upper": [170, 190, 255]},
-        "green": {"lower": [53, 115, 180], "upper": [66, 220, 255]},
+        "blue": {"lower": [92, 150, 210], "upper": [108, 255, 255]},
+        "pink": {"lower": [156, 80, 215], "upper": [170, 200, 255]},
+        "green": {"lower": [42, 95, 170], "upper": [68, 230, 255]},
     },
     "hold_start_hsv": {
         "blue": {"lower": [94, 170, 160], "upper": [104, 255, 235]},
@@ -55,7 +55,7 @@ class MusicGame26Config(ApplicationConfig):
     def __init__(self, instance_idx: int, group_id: str):
         ApplicationConfig.__init__(
             self,
-            app_id=music_game_26_const.APP_ID,
+            app_id=const.APP_ID,
             instance_idx=instance_idx,
             group_id=group_id,
         )
